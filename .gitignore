@@ -1,0 +1,28 @@
+# Local measurement logs & router/OS snapshots (never commit private network data)
+logs/
+snapshots/
+router_original/
+router_final/
+changes_*.md
+OPTIMIZATION_REPORT.md
+*.log
+*.flag
+
+# Secrets, credentials, keys & environment files
+.env
+.env.*
+*secret*
+*token*
+*credential*
+*password*
+*.key
+*.pem
+*.pfx
+*.p12
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
